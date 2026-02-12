@@ -1,0 +1,6 @@
+
+{
+  "name": "Lucky Person Randomizer",
+  "description": "A web application to randomly select a lucky person from a list fetched from a Google Sheet. It features a dynamic spinning animation, and users can start the randomization and reset the list. It prevents re-selecting a person until the list is reset.",
+  "requestFramePermissions": []
+}
